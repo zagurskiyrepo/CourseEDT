@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44ff1860-711b-41f5-bdcc-55c3b1a5bbf9">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44ff1860-711b-41f5-bdcc-55c3b1a5bbf9">
   <producedTypes>
     <objectType typeId="bb914e43-503c-477b-9b87-bd603d5f5437" valueTypeId="a4faa586-08be-4575-ac0f-1ac19b47e4ff"/>
     <refType typeId="81fd57d0-986d-4d4f-93e9-8ffc2b34d19a" valueTypeId="f8138953-493d-4a3c-b9de-f4997ffdd28c"/>
@@ -34,4 +34,19 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="db816041-9ad6-462b-8079-e4b763baa6bc">
+    <name>Производитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Производитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Производители</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Catalog>
