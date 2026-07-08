@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b33f3431-d6c3-4985-a507-7f99886f9f95">
+  <name>Магазин</name>
+  <synonym>
+    <key>ru</key>
+    <value>Магазин</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="39b10251-9530-4b90-9b5a-8ab1a8952b80"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="fe5d7ab5-4497-4fa2-862e-ee38e2495539"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="49eb4bb4-e114-47fc-ace8-fe32bcd248eb"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="1410fea3-7a46-4bd4-aa3e-59b6d2d31b96"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="7cbc2784-c3c8-4114-b1d3-625145686b29"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="644b1fdd-547a-4af1-b453-84a4b7605786"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="4090b98b-bc6f-40e2-bfb0-de6acc3175ed"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="63c04571-e200-411b-a845-cd297520b9ee">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Справочник1</catalogs>
+  <catalogs>Catalog.Производители</catalogs>
+  <documents>Document.ПоступлениеТовара</documents>
+  <dataProcessors>DataProcessor.ВнешняяОбработка</dataProcessors>
+</mdclass:Configuration>
