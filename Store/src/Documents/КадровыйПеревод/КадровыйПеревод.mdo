@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2f2fd0dd-9f91-4ef1-a61c-5be9987352f1">
+  <producedTypes>
+    <objectType typeId="dae0583e-eed4-4a45-9663-bbde2bba25f8" valueTypeId="6615ffee-b925-4da0-9c0a-0425ddb107db"/>
+    <refType typeId="db66ca8a-7570-4ef9-aa80-1665166aef99" valueTypeId="7ca5b608-ff20-4502-8b04-06da80130336"/>
+    <selectionType typeId="11a3fba7-3e7e-4db9-bd8c-fb07ee358517" valueTypeId="c11bf275-4a32-4d75-bd25-ae1638d9b83d"/>
+    <listType typeId="350dd049-f3fe-464a-96b8-37b925b22677" valueTypeId="cb82eb0f-0823-472b-b80d-948a9c84aac3"/>
+    <managerType typeId="c6bd9ddb-52fd-43b0-b4e2-05d011e78de0" valueTypeId="002f485f-69b7-441d-a0c2-4db67bbdce6a"/>
+  </producedTypes>
+  <name>КадровыйПеревод</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кадровый перевод</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.КадровыйПеревод.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
