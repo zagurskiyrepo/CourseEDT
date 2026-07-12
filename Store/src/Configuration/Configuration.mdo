@@ -45,5 +45,6 @@
   <catalogs>Catalog.Производители</catalogs>
   <documents>Document.ПоступлениеТовара</documents>
   <documents>Document.КадровыйПеревод</documents>
+  <documents>Document.РеализацияТоваров</documents>
   <dataProcessors>DataProcessor.ВнешняяОбработка</dataProcessors>
 </mdclass:Configuration>
